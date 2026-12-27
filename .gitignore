@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local environment variables
+.env
+.env.*
+
+# Firebase local cache and logs
+.firebase/
+*-debug.log
+
+# Server-side credentials, never commit these
+*serviceAccount*.json
+*service-account*.json
+*firebase-adminsdk*.json

@@ -1,0 +1,32 @@
+:root {
+    color-scheme: light dark;
+    --bg: light-dark(#f3f6f6, #101a1c);
+    --surface: light-dark(#ffffff, #182629);
+    --ink: light-dark(#17292c, #e3eeee);
+    --line: light-dark(#c5d3d4, #35494d);
+    --accent: light-dark(#14555a, #7cc7c9);
+    --ok: light-dark(#1e7a46, #5fce8f);
+    --bad: light-dark(#b3261e, #ff8a80);
+}
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1.05rem/1.6 Assistant, "Segoe UI", sans-serif;
+}
+button {
+    font: inherit;
+    color: inherit;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+}
+button:disabled {
+    cursor: default;
+}
+button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
